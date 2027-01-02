@@ -52,8 +52,8 @@ Outside of code: music, gaming, and a tech watch that never stops
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=NizardV&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-![GitHub Stats](https://readme-stats-lime-chi.vercel.app/api?username=NizardV&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://readme-stats-lime-chi.vercel.app/api/top-langs/?username=NizardV&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://raw.githubusercontent.com/NizardV/NizardV/output/stats.svg)
+![Top Langs](https://raw.githubusercontent.com/NizardV/NizardV/output/top-langs.svg)
 
 </div>
 
