@@ -26,7 +26,7 @@ Outside of code: music, gaming, and a tech watch that never stops
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| 🧠 **Vigil** | Personal AI OS — automated tech watch | `FastAPI` `Gemini` `Redis` `Docker` |
+| 🧠 **Vigil** | Personal automation platform — AI-assisted tech watch, GitHub & server security audits | `Django` `PostgreSQL` `Gemini` `Docker` |
 | 🛡️ **CYNA** | Cybersecurity SaaS marketplace *(best project of the year)* | `ASP.NET Core` `React` `Kotlin` |
 | 🌐 **nizard.dev** | Portfolio — Next.js now, Three.js / R3F soon | `Next.js` `R3F` |
 | 🎮 **Backrooms** | Video game — because game dev is serious work too | `Unity` `C#` |
